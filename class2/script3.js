@@ -9,6 +9,7 @@ let outputElem = document.getElementById("Output");
 outputElem.textContent=0;
 let selectedElem =null;
 let selectedOperator = '';
+let ans;
 addElem.addEventListener('click',function(){
     if(selectedElem){
         selectedElem.style.backgroundColor="";
